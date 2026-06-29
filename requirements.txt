@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+openpyxl
+Pillow
+requests
+jinja2
+mysql-connector-python
+weasyprint
